@@ -18,8 +18,6 @@ Met de module kan met de readHumidity functie aanroepen en de luchtigheid van de
 Voor de humidity sensor word alleen een arduino due gebruikt
 
 De module heeft ondersteuning voor de BME280 en DTH22 luchtvochtigheid sensor.. Voor de software moet de i2clbirary gebruikt worden die in de R2D2 build standaard inzit begrepen (en niet de hwlib i2c library. daarnaast is de rest te vinden in de [repo](https://gitlab.com/r2d2-2020/modules/humidity-sensor/-/tree/Release) . Als De code draait op de Arduino Due dan word de I2c bus gebruikt (met addres `0xFD`voor de BME280). De DTH22 heeft een pin_in_out nodig op de arduino due
-![Untitled_Sketch_bb](https://github.com/raubenravi/Humidity-Sensor/assets/22352927/d604bd08-2ace-4b30-94f3-7a1cf80c68ce)
-
 
 
 De hardware kan als volgt aangesloten worden
